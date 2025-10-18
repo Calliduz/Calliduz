@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Calliduz
 
-I'm a student with a basic understanding of JavaScript, Python, React, and Java. Currently, I'm working on a barangay-level website and have built a simple facial attendance system.
+I'm a student with a basic understanding of JavaScript, Python, React, and Java.
 
 **Interests:**  
 - Coding  
